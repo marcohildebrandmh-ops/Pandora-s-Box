@@ -1,0 +1,190 @@
+{
+ "units": "metres, Z up, at = centre of the footprint and height of the bottom, size = width X, depth Y, height Z",
+ "materials": {
+  "white": ["#eef0f0", 0.45, 0],
+  "dark": ["#23292d", 0.5, 0.2],
+  "steel": ["#aab3b9", 0.35, 0.9],
+  "wood": ["#c99a62", 0.6, 0],
+  "floor": ["#d9dee0", 0.5, 0],
+  "concrete": ["#a9a49c", 0.75, 0],
+  "oak": ["#8a5a34", 0.5, 0],
+  "wall": ["#f2f2ef", 0.85, 0],
+  "accent": ["#2f7bff", 0.4, 0],
+  "screen": ["#0c1012", 0.3, 0],
+  "glass": ["#dfeef5", 0.05, 0],
+  "grass": ["#6c9a45", 0.95, 0],
+  "sand": ["#d9bd86", 1, 0],
+  "path": ["#6d5a45", 1, 0],
+  "stone": ["#a8a49a", 0.95, 0]
+ },
+ "rooms": {
+  "workshop": {
+   "title": "Workshop",
+   "size": [7.6, 5.8, 3.0],
+   "floor": "concrete",
+   "open": ["left"],
+   "look": "Warm daylight from a large window on the left, light plaster walls, wooden slat panel behind the workbench, track lights.",
+   "objects": [
+    {"name": "Workbench", "shape": "box", "at": [0.12, 2.2, 0], "size": [2.1, 0.7, 0.9], "mat": "wood"},
+    {"name": "SlatPanel", "shape": "box", "at": [0.12, 2.82, 0], "size": [2.5, 0.06, 2.6], "mat": "oak"},
+    {"name": "Printer3D", "shape": "box", "at": [0.12, 2.2, 0.9], "size": [0.45, 0.45, 0.55], "mat": "white"},
+    {"name": "ComputerDesk", "shape": "box", "at": [-2.2, 2.25, 0], "size": [1.5, 0.7, 0.75], "mat": "wood"},
+    {"name": "Monitor", "shape": "box", "at": [-2.2, 2.45, 0.95], "size": [0.9, 0.05, 0.5], "mat": "screen"},
+    {"name": "DeskChair", "shape": "box", "at": [-2.0, 1.5, 0], "size": [0.6, 0.6, 1.1], "mat": "dark"},
+    {"name": "ElectronicsBench", "shape": "box", "at": [-3.2, 0.7, 0], "size": [0.75, 1.7, 0.8], "mat": "wood"},
+    {"name": "Breadboard", "shape": "box", "at": [-3.15, 0.7, 0.8], "size": [0.18, 0.3, 0.02], "mat": "white"},
+    {"name": "Stool", "shape": "cylinder", "at": [-2.5, 0.5, 0], "size": [0.36, 0.36, 0.5], "mat": "dark"},
+    {"name": "ProductShelf", "shape": "box", "at": [-3.5, -1.55, 0], "size": [0.45, 1.9, 2.0], "mat": "wood"},
+    {"name": "Turntable", "shape": "cylinder", "at": [-1.75, -0.95, 0], "size": [0.6, 0.6, 0.9], "mat": "white"},
+    {"name": "FilamentShelf", "shape": "box", "at": [2.5, 2.6, 0], "size": [2.2, 0.45, 2.2], "mat": "dark"},
+    {"name": "TestPress", "shape": "box", "at": [3.24, 1.25, 0.85], "size": [0.5, 0.5, 0.85], "mat": "steel"},
+    {"name": "ToolCabinet", "shape": "box", "at": [3.3, 1.25, 0], "size": [0.7, 1.3, 0.85], "mat": "dark"},
+    {"name": "PackingTable", "shape": "box", "at": [3.2, -1.2, 0], "size": [0.75, 1.5, 0.85], "mat": "wood"},
+    {"name": "NumbersScreen", "shape": "box", "at": [3.74, -1.15, 1.3], "size": [0.05, 1.6, 0.95], "mat": "screen"},
+    {"name": "WallPlanner", "shape": "box", "at": [1.35, -2.85, 0.93], "size": [2.7, 0.05, 1.35], "mat": "white"},
+    {"name": "Flipchart", "shape": "box", "at": [-1.3, 1.95, 0], "size": [0.75, 0.5, 1.85], "mat": "white"}
+   ],
+   "stations": [
+    ["printer", [0.62, 1.22, 1.5], [0.12, 2.18, 1.16]],
+    ["computer", [-2.3, 0.9, 1.55], [-2.2, 2.3, 1.16]],
+    ["electronics", [-2.2, 0.62, 1.35], [-3.15, 0.7, 0.86]],
+    ["shelf", [-1.0, -1.5, 1.45], [-3.4, -1.55, 1.2]],
+    ["strength", [2.05, 0.5, 1.45], [3.24, 1.25, 1.22]],
+    ["packing", [-1.05, -1.9, 1.42], [-1.75, -0.95, 1.08]],
+    ["planner", [1.35, 0.2, 1.62], [1.35, -2.9, 1.6]]
+   ]
+  },
+  "lab": {
+   "title": "Lab",
+   "size": [9.6, 8.0, 3.2],
+   "floor": "white",
+   "open": [],
+   "look": "White and calm, rounded corners, ring light in the ceiling, thin accent lines in the floor.",
+   "objects": [
+    {"name": "CentrePedestal", "shape": "cylinder", "at": [0, -0.1, 0], "size": [1.5, 1.5, 0.95], "mat": "white"},
+    {"name": "LogoWall", "shape": "box", "at": [0, 3.9, 0.4], "size": [2.2, 0.08, 2.3], "mat": "white"},
+    {"name": "BoardLeft", "shape": "box", "at": [-3.02, 3.9, 0.93], "size": [2.8, 0.06, 1.7], "mat": "screen"},
+    {"name": "BoardRight", "shape": "box", "at": [3.02, 3.9, 0.93], "size": [2.8, 0.06, 1.7], "mat": "screen"},
+    {"name": "ArmTable", "shape": "box", "at": [1.3, 2.0, 0], "size": [1.9, 0.9, 0.74], "mat": "white"},
+    {"name": "ArmBase", "shape": "cylinder", "at": [1.42, 2.35, 0.74], "size": [0.22, 0.22, 0.3], "mat": "dark"},
+    {"name": "ArmScreen", "shape": "box", "at": [2.6, 1.4, 0], "size": [0.75, 0.1, 1.35], "mat": "dark"},
+    {"name": "TensileTester", "shape": "box", "at": [3.4, -0.15, 0], "size": [0.75, 0.7, 1.9], "mat": "white"},
+    {"name": "WalkingRobot", "shape": "box", "at": [-1.75, -1.25, 0], "size": [0.35, 0.75, 0.6], "mat": "dark"},
+    {"name": "WheeledRobot", "shape": "box", "at": [-1.9, 1.25, 0], "size": [0.3, 0.3, 1.4], "mat": "dark"},
+    {"name": "SideShelf", "shape": "box", "at": [-4.5, 0.2, 0], "size": [0.35, 2.2, 1.9], "mat": "white"},
+    {"name": "BalanceBoardStand", "shape": "box", "at": [-3.2, -2.6, 0], "size": [1.0, 0.6, 0.45], "mat": "white"}
+   ],
+   "stations": [
+    ["ball_test", [2.0, -3.3, 1.35], [0.2, -0.6, 0.95]],
+    ["robot_arm", [1.2, -0.35, 1.7], [1.3, 2.0, 1.0]],
+    ["material_test", [1.6, -1.55, 1.4], [3.4, -0.15, 1.0]],
+    ["walking_robot", [-0.2, -2.9, 1.1], [-1.75, -1.1, 0.4]],
+    ["wheeled_robot", [-0.75, -0.55, 1.15], [-1.9, 1.25, 0.72]],
+    ["projects", [-2.2, -0.2, 1.7], [-3.0, 3.9, 1.75]]
+   ]
+  },
+  "factory": {
+   "title": "Factory",
+   "size": [11, 7, 4.2],
+   "floor": "floor",
+   "open": [],
+   "look": "Bright hall, steel columns and roof beams, marked lane through the middle, large plan on the back wall.",
+   "objects": [
+    {"name": "PrinterRack", "shape": "box", "at": [-2.65, 2.85, 0], "size": [4.2, 0.6, 1.0], "mat": "dark"},
+    {"name": "Printer1", "shape": "box", "at": [-4.3, 2.85, 1.0], "size": [0.44, 0.42, 0.56], "mat": "white"},
+    {"name": "Printer2", "shape": "box", "at": [-3.6399999999999997, 2.85, 1.0], "size": [0.44, 0.42, 0.56], "mat": "white"},
+    {"name": "Printer3", "shape": "box", "at": [-2.9799999999999995, 2.85, 1.0], "size": [0.44, 0.42, 0.56], "mat": "white"},
+    {"name": "Printer4", "shape": "box", "at": [-2.32, 2.85, 1.0], "size": [0.44, 0.42, 0.56], "mat": "white"},
+    {"name": "Printer5", "shape": "box", "at": [-1.6599999999999997, 2.85, 1.0], "size": [0.44, 0.42, 0.56], "mat": "white"},
+    {"name": "Printer6", "shape": "box", "at": [-0.9999999999999996, 2.85, 1.0], "size": [0.44, 0.42, 0.56], "mat": "white"},
+    {"name": "ArmRail", "shape": "box", "at": [-2.1, 1.75, 0], "size": [4.9, 0.3, 0.1], "mat": "steel"},
+    {"name": "TakeOffArm", "shape": "cylinder", "at": [-1.5, 1.75, 0.1], "size": [0.26, 0.26, 1.3], "mat": "white"},
+    {"name": "Conveyor", "shape": "box", "at": [2.0, 1.0, 0.68], "size": [3.3, 0.45, 0.12], "mat": "dark"},
+    {"name": "ConveyorLegL", "shape": "box", "at": [0.6, 1.0, 0], "size": [0.08, 0.4, 0.68], "mat": "steel"},
+    {"name": "ConveyorLegR", "shape": "box", "at": [3.4, 1.0, 0], "size": [0.08, 0.4, 0.68], "mat": "steel"},
+    {"name": "InspectionGateL", "shape": "box", "at": [2.0, 1.34, 0], "size": [0.14, 0.08, 1.5], "mat": "dark"},
+    {"name": "InspectionGateR", "shape": "box", "at": [2.0, 0.66, 0], "size": [0.14, 0.08, 1.5], "mat": "dark"},
+    {"name": "InspectionGateTop", "shape": "box", "at": [2.0, 1.0, 1.5], "size": [0.2, 0.8, 0.14], "mat": "white"},
+    {"name": "PackingArm", "shape": "cylinder", "at": [4.1, 1.78, 0], "size": [0.26, 0.26, 1.35], "mat": "white"},
+    {"name": "TransportRobot", "shape": "box", "at": [4.6, 1.05, 0], "size": [0.52, 0.44, 0.65], "mat": "white"},
+    {"name": "PlanBoard", "shape": "box", "at": [3.45, 3.42, 1.15], "size": [3.4, 0.05, 1.78], "mat": "screen"},
+    {"name": "MaterialShelf", "shape": "box", "at": [-5.2, -1.85, 0], "size": [0.45, 2.3, 2.0], "mat": "dark"},
+    {"name": "DispatchRollers", "shape": "box", "at": [4.75, -1.7, 0], "size": [0.6, 2.1, 0.6], "mat": "steel"},
+    {"name": "CheckPedestal", "shape": "cylinder", "at": [-3.0, -2.45, 0], "size": [0.72, 0.72, 0.89], "mat": "white"},
+    {"name": "CheckScreen", "shape": "box", "at": [-3.0, -3.42, 1.19], "size": [2.0, 0.05, 1.12], "mat": "screen"},
+    {"name": "LaneEdgeA", "shape": "box", "at": [0, 0.1, 0.001], "size": [10.8, 0.06, 0.004], "mat": "accent"},
+    {"name": "LaneEdgeB", "shape": "box", "at": [0, -1.35, 0.001], "size": [10.8, 0.06, 0.004], "mat": "accent"}
+   ],
+   "stations": [
+    ["orders", [2.9, -0.9, 1.75], [3.45, 3.4, 2.05]],
+    ["printers", [-1.9, -0.7, 1.75], [-2.6, 2.6, 1.0]],
+    ["robot_line", [1.7, -2.2, 1.85], [2.35, 1.3, 0.95]],
+    ["manufacturer", [-1.75, 0.05, 1.78], [-2.95, -3.0, 1.42]],
+    ["material", [-2.6, -1.5, 1.6], [-5.2, -1.7, 1.05]]
+   ]
+  },
+  "testfield": {
+   "title": "Test field",
+   "size": [14, 14, 0],
+   "floor": "grass",
+   "open": ["all"],
+   "look": "Garden in daylight, hedge and trees around it. Oval track, 1.4 wide: ramp, platform and stairs on one side, sand, rocks and beams on the other.",
+   "objects": [
+    {"name": "TrackLeft", "shape": "box", "at": [-1.7, 0, 0.002], "size": [1.4, 5.2, 0.01], "mat": "path"},
+    {"name": "TrackRight", "shape": "box", "at": [1.7, 0, 0.002], "size": [1.4, 5.2, 0.01], "mat": "path"},
+    {"name": "TrackTop", "shape": "box", "at": [0, 3.3, 0.002], "size": [4.8, 1.4, 0.01], "mat": "path"},
+    {"name": "TrackBottom", "shape": "box", "at": [0, -3.3, 0.002], "size": [4.8, 1.4, 0.01], "mat": "path"},
+    {"name": "Ramp18deg", "shape": "ramp", "at": [-1.7, -0.89, 0], "size": [1.24, 1.29, 0.42], "mat": "wood"},
+    {"name": "Platform", "shape": "box", "at": [-1.7, 0.16, 0.36], "size": [1.24, 0.8, 0.06], "mat": "wood"},
+    {"name": "Stair1", "shape": "box", "at": [-1.7, 0.6950000000000001, 0], "size": [1.24, 0.27, 0.315], "mat": "wood"},
+    {"name": "Stair2", "shape": "box", "at": [-1.7, 0.9650000000000001, 0], "size": [1.24, 0.27, 0.21], "mat": "wood"},
+    {"name": "Stair3", "shape": "box", "at": [-1.7, 1.235, 0], "size": [1.24, 0.27, 0.105], "mat": "wood"},
+    {"name": "SandPit", "shape": "box", "at": [1.7, 0.9, 0], "size": [1.3, 2.6, 0.07], "mat": "sand"},
+    {"name": "RockBed", "shape": "box", "at": [1.7, -1.1, 0], "size": [1.3, 1.2, 0.015], "mat": "stone"},
+    {"name": "Rock0", "shape": "rock", "at": [1.25, -1.5, 0], "size": [0.22, 0.2, 0.07], "mat": "stone"},
+    {"name": "Rock1", "shape": "rock", "at": [1.5999999999999999, -1.35, 0], "size": [0.22, 0.2, 0.05], "mat": "stone"},
+    {"name": "Rock2", "shape": "rock", "at": [2.0, -1.52, 0], "size": [0.22, 0.2, 0.09], "mat": "stone"},
+    {"name": "Rock3", "shape": "rock", "at": [2.2, -1.1, 0], "size": [0.22, 0.2, 0.06], "mat": "stone"},
+    {"name": "Rock4", "shape": "rock", "at": [1.4, -1.05, 0], "size": [0.22, 0.2, 0.08], "mat": "stone"},
+    {"name": "Rock5", "shape": "rock", "at": [1.8, -0.9000000000000001, 0], "size": [0.22, 0.2, 0.05], "mat": "stone"},
+    {"name": "Rock6", "shape": "rock", "at": [2.12, -0.7200000000000001, 0], "size": [0.22, 0.2, 0.07], "mat": "stone"},
+    {"name": "Rock7", "shape": "rock", "at": [1.2, -0.6800000000000002, 0], "size": [0.22, 0.2, 0.06], "mat": "stone"},
+    {"name": "Beam1", "shape": "box", "at": [1.7, -2.0, 0], "size": [1.36, 0.1, 0.075], "mat": "wood"},
+    {"name": "Beam2", "shape": "box", "at": [1.7, -2.32, 0], "size": [1.36, 0.1, 0.075], "mat": "wood"},
+    {"name": "Beam3", "shape": "box", "at": [1.7, -2.64, 0], "size": [1.36, 0.1, 0.075], "mat": "wood"},
+    {"name": "GatePostL", "shape": "box", "at": [-2.54, -2.3, 0], "size": [0.07, 0.07, 1.6], "mat": "dark"},
+    {"name": "GatePostR", "shape": "box", "at": [-0.86, -2.3, 0], "size": [0.07, 0.07, 1.6], "mat": "dark"},
+    {"name": "GateSign", "shape": "box", "at": [-1.7, -2.3, 1.46], "size": [1.76, 0.05, 0.27], "mat": "accent"},
+    {"name": "LivePole", "shape": "cylinder", "at": [0, 0, 0], "size": [0.05, 0.05, 0.75], "mat": "dark"},
+    {"name": "LiveScreen", "shape": "box", "at": [0, 0, 0.7], "size": [1.66, 0.05, 0.97], "mat": "screen"}
+   ],
+   "stations": [
+    ["test_field", [-5.2, -6.2, 2.6], [0, 0, 0.3]]
+   ]
+  },
+  "office": {
+   "title": "Office",
+   "size": [6.8, 5.6, 2.8],
+   "floor": "oak",
+   "open": ["front"],
+   "look": "Parquet, slat wall behind the desk, warm light, large software wall on the left.",
+   "objects": [
+    {"name": "SlatWall", "shape": "box", "at": [-0.2, 2.72, 0], "size": [3.6, 0.06, 2.7], "mat": "oak"},
+    {"name": "Desk", "shape": "box", "at": [-0.2, 2.0, 0], "size": [2.0, 0.8, 0.74], "mat": "wood"},
+    {"name": "Monitor", "shape": "box", "at": [-0.55, 2.2, 0.86], "size": [0.75, 0.05, 0.45], "mat": "screen"},
+    {"name": "Chair", "shape": "box", "at": [-0.5, 1.25, 0], "size": [0.62, 0.62, 1.15], "mat": "dark"},
+    {"name": "BookA", "shape": "box", "at": [0.4, 1.85, 0.74], "size": [0.3, 0.22, 0.03], "mat": "accent"},
+    {"name": "BookB", "shape": "box", "at": [0.75, 1.85, 0.74], "size": [0.3, 0.22, 0.03], "mat": "white"},
+    {"name": "Bookshelf", "shape": "box", "at": [-2.9, 2.4, 0], "size": [0.9, 0.32, 1.9], "mat": "white"},
+    {"name": "SoftwareWall", "shape": "box", "at": [-3.35, -0.3, 0.95], "size": [0.05, 2.6, 1.35], "mat": "screen"},
+    {"name": "Sideboard", "shape": "box", "at": [-3.1, -0.4, 0], "size": [0.45, 2.4, 0.75], "mat": "white"},
+    {"name": "PictureFrame", "shape": "box", "at": [1.9, 2.74, 1.2], "size": [0.9, 0.04, 0.7], "mat": "white"}
+   ],
+   "stations": [
+    ["floor_planner", [-0.5, 0.95, 1.42], [-0.55, 2.2, 1.1]],
+    ["books", [0.6, 1.05, 1.5], [0.6, 1.85, 0.78]],
+    ["software", [-0.6, -0.2, 1.6], [-3.3, -0.3, 1.6]]
+   ]
+  }
+ }
+}

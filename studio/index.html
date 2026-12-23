@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>My Studio</title>
+    <meta
+      name="claude:search"
+      content="A walkable 3D manufacturing studio with workshop, lab, factory and outdoor test field. Design and slice parts, run a virtual 3D printer, test strength, check circuits, teach a robot arm, plan production and check whether a part can be manufactured."
+    />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <link rel="stylesheet" href="css/app.css" />
+    <script type="importmap">
+      {
+        "imports": {
+          "three": "https://cdn.jsdelivr.net/npm/three@0.188.0/build/three.module.js",
+          "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.188.0/examples/jsm/"
+        }
+      }
+    </script>
+  </head>
+  <body>
+    <canvas id="stage" aria-label="3D view of the room"></canvas>
+    <div id="spots" aria-hidden="false"></div>
+    <claude-header id="top">
+      <div class="brand"><img id="logo" alt="" width="28" height="28" /><b data-brand>My Studio</b></div>
+      <div class="rooms" role="group" aria-label="Choose a room">
+        <button type="button" data-room="studio" aria-pressed="true">Workshop</button
+        ><button type="button" data-room="lab" aria-pressed="false">Lab</button
+        ><button type="button" data-room="fabrik" aria-pressed="false">Factory</button
+        ><button type="button" data-room="garten" aria-pressed="false">Test field</button>
+      </div>
+    </claude-header>
+    <div id="helper">
+      <span id="hint" hidden></span>
+      <div id="hkap">
+        <span id="tts" hidden></span
+        ><button type="button" id="hbtn" aria-label="Switch the assistant on"><i id="hface"></i></button>
+      </div>
+    </div>
+    <section id="hbox" hidden aria-label="Conversation with the assistant"></section>
+    <nav id="dock" aria-label="Stations"></nav>
+    <aside id="panel" hidden aria-label="Station">
+      <header>
+        <div>
+          <h2 id="pt"></h2>
+          <p id="ps"></p>
+        </div>
+        <button type="button" id="px" aria-label="Close">×</button>
+      </header>
+      <div id="ptabs" role="tablist"></div>
+      <div id="pbody"></div>
+    </aside>
+    <div id="big" hidden></div>
+    <div id="jar" hidden></div>
+    <div id="cam"></div>
+    <div id="toast" role="status" hidden></div>
+    <div id="load">
+      <img id="logo2" alt="" width="84" height="84" /><b data-brand>My Studio</b>
+      <div class="lb"><i></i></div>
+      <p>Loading: Workshop</p>
+    </div>
+    <script type="module" src="js/main.js"></script>
+  </body>
+</html>
